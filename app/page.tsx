@@ -4,6 +4,7 @@ import { Marquee } from '@/components/marquee'
 import { Story } from '@/components/story'
 import { Founders } from '@/components/founders'
 import { WhyBaked } from '@/components/why-baked'
+import { Flavors } from '@/components/flavors'
 import { OrderSection } from '@/components/order-section'
 import { Faq } from '@/components/faq'
 import { SiteFooter } from '@/components/site-footer'
@@ -19,6 +20,7 @@ export default function Page() {
         <Story />
         <Founders />
         <WhyBaked />
+        <Flavors />
         <OrderSection />
         <Faq />
       </main>

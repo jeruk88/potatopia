@@ -102,7 +102,7 @@ export function Hero() {
             className="absolute -bottom-6 -left-4 rounded-2xl bg-card px-5 py-3 text-card-foreground shadow-xl md:-left-8"
           >
             <p className="font-display text-xl font-bold leading-tight">Netto 110 g</p>
-            <p className="text-xs font-semibold text-muted-foreground">Rasa Original</p>
+            <p className="text-xs font-semibold text-muted-foreground">Original &amp; BBQ</p>
           </motion.div>
         </motion.div>
       </div>

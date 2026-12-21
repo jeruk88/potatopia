@@ -8,11 +8,13 @@ import { cn } from '@/lib/utils'
 import { WordReveal } from './word-reveal'
 
 const deliveryOptions = ['Kirim ke alamat', 'Ambil sendiri (pick up)']
+const flavorOptions = ['Original', 'BBQ', 'Campur Original & BBQ']
 
 export function OrderSection() {
   const [selected, setSelected] = useState(packages[1].id)
   const [qty, setQty] = useState(1)
   const [delivery, setDelivery] = useState(deliveryOptions[0])
+  const [flavor, setFlavor] = useState(flavorOptions[0])
 
   const pkg = packages.find((p) => p.id === selected) ?? packages[0]
   const totalTubes = pkg.tubes * qty
@@ -31,7 +33,8 @@ export function OrderSection() {
       '',
       `Paket: ${pkg.name} (${pkg.tubes} tube)`,
       `Jumlah paket: ${qty}`,
-      `Total: ${totalTubes} tube Potatopia Original`,
+      `Rasa: ${flavor}`,
+      `Total: ${totalTubes} tube Potatopia`,
       `Pengambilan: ${delivery}`,
       '',
       `Nama: ${name}`,
@@ -117,7 +120,7 @@ export function OrderSection() {
             <div>
               <p className="text-sm font-bold uppercase tracking-widest text-primary">Ringkasan pesanan</p>
               <p className="mt-2 font-display text-3xl font-bold">{pkg.name}</p>
-              <p className="text-muted-foreground">{`${pkg.tubes} tube per paket · Rasa Original`}</p>
+              <p className="text-muted-foreground">{`${pkg.tubes} tube per paket · Rasa ${flavor}`}</p>
             </div>
 
             <div className="flex flex-col gap-2">
@@ -170,6 +173,34 @@ export function OrderSection() {
               <Field label="Nama lengkap" name="name" placeholder="Contoh: Rina Putri" required autoComplete="name" />
               <Field label="No. WhatsApp (opsional)" name="phone" placeholder="08xxxxxxxxxx" type="tel" autoComplete="tel" />
             </div>
+
+            <fieldset className="flex flex-col gap-2">
+              <legend className="mb-2 text-sm font-semibold">Pilih rasa</legend>
+              <div className="flex flex-wrap gap-2">
+                {flavorOptions.map((opt) => (
+                  <label
+                    key={opt}
+                    className={cn(
+                      'cursor-pointer rounded-full border-2 px-4 py-2 text-sm font-semibold transition-colors has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-ring',
+                      flavor === opt ? 'border-primary bg-primary text-primary-foreground' : 'border-input',
+                    )}
+                  >
+                    <input
+                      type="radio"
+                      name="flavor"
+                      value={opt}
+                      checked={flavor === opt}
+                      onChange={() => setFlavor(opt)}
+                      className="sr-only"
+                    />
+                    {opt}
+                  </label>
+                ))}
+              </div>
+              {flavor === flavorOptions[2] && (
+                <p className="text-xs text-muted-foreground">Pembagian rasa bisa kamu tulis di kolom catatan.</p>
+              )}
+            </fieldset>
 
             <fieldset className="flex flex-col gap-2">
               <legend className="mb-2 text-sm font-semibold">Metode pengambilan</legend>

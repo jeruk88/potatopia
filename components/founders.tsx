@@ -29,11 +29,12 @@ export function Founders() {
           className="overflow-hidden rounded-[2rem] border-4 border-secondary"
         >
           <Image
-            src="/images/founders.png"
-            alt="Isnaini Hasanah dan Kisela Setiani mengemas tube Potatopia di dapur produksi"
-            width={1024}
-            height={1024}
-            className="aspect-square h-auto w-full object-cover"
+            src="/images/founders-real.jpg"
+            alt="Isnaini Hasanah dan Kisela Setiani duduk bersama sambil menikmati tube Potatopia Original"
+            width={1600}
+            height={868}
+            sizes="(min-width: 1024px) 560px, 100vw"
+            className="aspect-[4/5] h-auto w-full object-cover object-[50%_45%] sm:aspect-[4/3]"
           />
         </motion.div>
 

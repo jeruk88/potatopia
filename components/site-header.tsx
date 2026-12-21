@@ -9,6 +9,7 @@ const links = [
   { href: '#cerita', label: 'Cerita Kami' },
   { href: '#founder', label: 'Founder' },
   { href: '#kenapa', label: 'Kenapa Dipanggang' },
+  { href: '#rasa', label: 'Rasa' },
   { href: '#pesan', label: 'Paket' },
   { href: '#faq', label: 'FAQ' },
 ]
