@@ -33,7 +33,7 @@ export const flavors: Flavor[] = [
       'Bumbu barbekyu berasap dengan sentuhan paprika dan manis gurih yang meresap di setiap keping. Teman paling pas buat nonton dan nongkrong.',
     notes: ['Smoky & sedikit manis', 'Taburan paprika', 'Favorit buat nongkrong'],
     image: '/images/flavor-bbq.png',
-    alt: 'Tube cokelat marun Potatopia rasa BBQ dengan keripik bertabur bumbu barbekyu',
+    alt: 'Tube merah Potatopia rasa BBQ dengan keripik bertabur bumbu barbekyu',
   },
 ]
 
