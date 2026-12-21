@@ -22,8 +22,8 @@ export const flavors: Flavor[] = [
     description:
       'Rasa kentang asli yang dipanggang perlahan, cukup dengan sejumput garam. Sederhana, ringan, dan bikin tangan terus balik ke tube.',
     notes: ['Gurih asin ringan', 'Rasa kentang paling terasa', 'Cocok untuk semua umur'],
-    image: '/images/flavor-original.png',
-    alt: 'Tube merah Potatopia rasa Original dengan keripik kentang panggang di sekelilingnya',
+    image: '/images/flavor-original.jpg',
+    alt: 'Kemasan tube merah Potatopia rasa Original dengan maskot kentang koki',
   },
   {
     id: 'bbq',
@@ -32,8 +32,8 @@ export const flavors: Flavor[] = [
     description:
       'Bumbu barbekyu berasap dengan sentuhan paprika dan manis gurih yang meresap di setiap keping. Teman paling pas buat nonton dan nongkrong.',
     notes: ['Smoky & sedikit manis', 'Taburan paprika', 'Favorit buat nongkrong'],
-    image: '/images/flavor-bbq.png',
-    alt: 'Tube merah Potatopia rasa BBQ dengan keripik bertabur bumbu barbekyu',
+    image: '/images/flavor-bbq.jpg',
+    alt: 'Kemasan tube merah Potatopia rasa BBQ dengan maskot kentang koki',
   },
 ]
 
